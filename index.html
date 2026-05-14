@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoldPlace — Брендовая одежда напрямую</title>
+    <meta name="description" content="FoldPlace — брендовые вещи под заказ. Nike, Adidas, Stussy, Stone Island, Carhartt, Arc'teryx и десятки других брендов. До −60% от розницы.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M20 30 L40 25 L60 30 L80 25 L80 70 L60 75 L40 70 L20 75 Z M40 25 L40 70 M60 30 L60 75' stroke='%230a0a0a' stroke-width='6' fill='none' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+    <div class="grain"></div>
+    <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#top" class="logo">
+                <svg class="logo-icon" viewBox="0 0 100 100" aria-hidden="true">
+                    <path d="M20 30 L40 25 L60 30 L80 25 L80 70 L60 75 L40 70 L20 75 Z M40 25 L40 70 M60 30 L60 75"
+                          stroke="currentColor" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                </svg>
+                <span class="logo-text">FoldPlace</span>
+            </a>
+            <nav class="nav">
+                <a href="#manifesto">Манифест</a>
+                <a href="#how">Процесс</a>
+                <a href="#why">Принципы</a>
+                <a href="#pricing">Экономия</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="#contact" class="btn btn-primary btn-sm" data-cursor="hover">
+                Связаться
+                <span class="btn-arrow">↗</span>
+            </a>
+            <button class="burger" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <a id="top"></a>
+
+    <!-- ============== HERO ============== -->
+    <section class="hero">
+        <div class="hero-bg-text" aria-hidden="true">FOLD</div>
+
+        <div class="container">
+            <div class="hero-top">
+                <div class="hero-badge">
+                    <span class="dot"></span>
+                    Принимаем заказы — отвечаем в Telegram за 15 минут
+                </div>
+                <div class="hero-meta">
+                    <span class="hero-meta-item">№001 / SS26</span>
+                    <span class="hero-meta-item">Made by hand</span>
+                </div>
+            </div>
+
+            <h1 class="hero-title">
+                <span class="hl-line">Брендовая</span>
+                <span class="hl-line"><em>одежда</em></span>
+                <span class="hl-line">прямо из <span class="hl-mark">шоурумов</span></span>
+            </h1>
+
+            <div class="hero-bottom">
+                <div class="hero-sub-block">
+                    <p class="hero-sub">
+                        Мы не магазин. Мы тонкая прослойка между официальным шоурумом бренда и твоим шкафом. Без витрин, без переплат, без воздуха в цене.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary" data-cursor="hover">
+                            Оставить запрос
+                            <span class="btn-arrow">→</span>
+                        </a>
+                        <a href="#how" class="btn btn-ghost" data-cursor="hover">Как это работает</a>
+                    </div>
+                </div>
+
+                <aside class="hero-card">
+                    <div class="hero-card-row">
+                        <span>Доставка</span>
+                        <strong>12–18 дней</strong>
+                    </div>
+                    <div class="hero-card-row">
+                        <span>Экономия</span>
+                        <strong>до −60%</strong>
+                    </div>
+                    <div class="hero-card-row">
+                        <span>Оригинал</span>
+                        <strong>гарантия</strong>
+                    </div>
+                    <div class="hero-card-foot">
+                        <svg viewBox="0 0 100 100" aria-hidden="true">
+                            <path d="M20 30 L40 25 L60 30 L80 25 L80 70 L60 75 L40 70 L20 75 Z M40 25 L40 70 M60 30 L60 75"
+                                  stroke="currentColor" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                        </svg>
+                        <span>FoldPlace · Buyer's Guide</span>
+                    </div>
+                </aside>
+            </div>
+
+            <div class="scroll-hint">
+                <span>Scroll</span>
+                <svg width="14" height="22" viewBox="0 0 14 22" fill="none">
+                    <path d="M7 1v20M1 15l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== ZIGZAG DIVIDER ============== -->
+    <div class="zigzag" aria-hidden="true"></div>
+
+    <!-- ============== BRANDS MARQUEE ============== -->
+    <section class="brands">
+        <div class="brands-label">
+            <span>· Бренды, которые мы привозим ·</span>
+        </div>
+        <div class="marquee marquee-1">
+            <div class="marquee-track">
+                <span>Nike</span><span class="m-dot">◆</span>
+                <span>Adidas</span><span class="m-dot">◆</span>
+                <span>Stüssy</span><span class="m-dot">◆</span>
+                <span>Stone Island</span><span class="m-dot">◆</span>
+                <span>Carhartt WIP</span><span class="m-dot">◆</span>
+                <span>Arc'teryx</span><span class="m-dot">◆</span>
+                <span>New Balance</span><span class="m-dot">◆</span>
+                <span>Jordan</span><span class="m-dot">◆</span>
+                <span>Palace</span><span class="m-dot">◆</span>
+                <span>The North Face</span><span class="m-dot">◆</span>
+                <span>Nike</span><span class="m-dot">◆</span>
+                <span>Adidas</span><span class="m-dot">◆</span>
+                <span>Stüssy</span><span class="m-dot">◆</span>
+                <span>Stone Island</span><span class="m-dot">◆</span>
+                <span>Carhartt WIP</span><span class="m-dot">◆</span>
+                <span>Arc'teryx</span><span class="m-dot">◆</span>
+                <span>New Balance</span><span class="m-dot">◆</span>
+                <span>Jordan</span><span class="m-dot">◆</span>
+                <span>Palace</span><span class="m-dot">◆</span>
+                <span>The North Face</span><span class="m-dot">◆</span>
+            </div>
+        </div>
+        <div class="marquee marquee-2">
+            <div class="marquee-track">
+                <span>Salomon</span><span class="m-dot">×</span>
+                <span>Maison Margiela</span><span class="m-dot">×</span>
+                <span>Acne Studios</span><span class="m-dot">×</span>
+                <span>A.P.C.</span><span class="m-dot">×</span>
+                <span>Cole Buxton</span><span class="m-dot">×</span>
+                <span>Polo Ralph Lauren</span><span class="m-dot">×</span>
+                <span>Comme des Garçons</span><span class="m-dot">×</span>
+                <span>Patta</span><span class="m-dot">×</span>
+                <span>Awake NY</span><span class="m-dot">×</span>
+                <span>Yeezy</span><span class="m-dot">×</span>
+                <span>Salomon</span><span class="m-dot">×</span>
+                <span>Maison Margiela</span><span class="m-dot">×</span>
+                <span>Acne Studios</span><span class="m-dot">×</span>
+                <span>A.P.C.</span><span class="m-dot">×</span>
+                <span>Cole Buxton</span><span class="m-dot">×</span>
+                <span>Polo Ralph Lauren</span><span class="m-dot">×</span>
+                <span>Comme des Garçons</span><span class="m-dot">×</span>
+                <span>Patta</span><span class="m-dot">×</span>
+                <span>Awake NY</span><span class="m-dot">×</span>
+                <span>Yeezy</span><span class="m-dot">×</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== MANIFESTO ============== -->
+    <section class="manifesto" id="manifesto">
+        <div class="container">
+            <div class="manifesto-tag">
+                <span class="tag-line"></span>
+                <span>Манифест</span>
+            </div>
+
+            <div class="manifesto-grid">
+                <p class="manifesto-text">
+                    <span class="word">Один</span>
+                    <span class="word">шкаф,</span>
+                    <span class="word">десять</span>
+                    <span class="word"><em>любимых</em></span>
+                    <span class="word">вещей.</span>
+                    <span class="word">Без</span>
+                    <span class="word">наценки</span>
+                    <span class="word">за</span>
+                    <span class="word">витрину,</span>
+                    <span class="word">без</span>
+                    <span class="word">«сезонной»</span>
+                    <span class="word">накрутки,</span>
+                    <span class="word">без</span>
+                    <span class="word">очередей</span>
+                    <span class="word">за</span>
+                    <span class="word"><span class="hl-mark-sm">оригиналом.</span></span>
+                </p>
+                <div class="manifesto-stamp">
+                    <div class="stamp-circle">
+                        <svg viewBox="0 0 200 200">
+                            <defs>
+                                <path id="circlePath" d="M 100, 100 m -78, 0 a 78,78 0 1,1 156,0 a 78,78 0 1,1 -156,0"/>
+                            </defs>
+                            <text font-family="Space Grotesk" font-size="15" font-weight="600" letter-spacing="3">
+                                <textPath href="#circlePath">FOLDPLACE · BUYER'S CIRCLE · EST. 2026 · </textPath>
+                            </text>
+                        </svg>
+                        <div class="stamp-icon">
+                            <svg viewBox="0 0 100 100" aria-hidden="true">
+                                <path d="M20 30 L40 25 L60 30 L80 25 L80 70 L60 75 L40 70 L20 75 Z M40 25 L40 70 M60 30 L60 75"
+                                      stroke="currentColor" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== HOW ============== -->
+    <section class="how" id="how">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-tag">
+                    <span class="tag-line"></span>
+                    <span>Процесс · 04 шага</span>
+                </div>
+                <h2 class="section-title">
+                    От ссылки —<br>
+                    <em>до посылки.</em>
+                </h2>
+                <p class="section-sub">Без сложных корзин, регистраций и капч. Всё через личного менеджера в Telegram.</p>
+            </div>
+
+            <ol class="timeline">
+                <li class="tl-step">
+                    <div class="tl-num">01</div>
+                    <div class="tl-bar"></div>
+                    <div class="tl-content">
+                        <h3>Скиньте ссылку или фото</h3>
+                        <p>Покажите модель, цвет и желаемый размер. Не уверены — поможем подобрать по референсу. Подскажем, что хорошо садится по фигуре.</p>
+                        <div class="tl-tag">~5 минут</div>
+                    </div>
+                </li>
+                <li class="tl-step">
+                    <div class="tl-num">02</div>
+                    <div class="tl-bar"></div>
+                    <div class="tl-content">
+                        <h3>Получите финальную цену</h3>
+                        <p>Считаем итог в рублях: товар + доставка до двери. Цена фиксируется в момент оформления и больше не меняется.</p>
+                        <div class="tl-tag">~15 минут</div>
+                    </div>
+                </li>
+                <li class="tl-step">
+                    <div class="tl-num">03</div>
+                    <div class="tl-bar"></div>
+                    <div class="tl-content">
+                        <h3>Оплачиваете 50%</h3>
+                        <p>Предоплата запускает выкуп. Остаток — когда вещь приедет на наш склад в Москве и пройдёт проверку.</p>
+                        <div class="tl-tag">через СБП / карту</div>
+                    </div>
+                </li>
+                <li class="tl-step">
+                    <div class="tl-num">04</div>
+                    <div class="tl-content">
+                        <h3>Получаете посылку</h3>
+                        <p>12–18 дней — и трек у вас. Курьером по Москве и СПб, либо СДЭК / Boxberry / Почта России в любой регион.</p>
+                        <div class="tl-tag">12–18 дней</div>
+                    </div>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ============== WHY / PRINCIPLES ============== -->
+    <section class="why" id="why">
+        <div class="container">
+            <div class="section-head section-head-row">
+                <div>
+                    <div class="section-tag">
+                        <span class="tag-line"></span>
+                        <span>Принципы</span>
+                    </div>
+                    <h2 class="section-title">
+                        Шесть правил,<br>
+                        <em>от которых не отступаем.</em>
+                    </h2>
+                </div>
+                <a href="#contact" class="btn btn-ghost btn-arrow-link" data-cursor="hover">
+                    Написать нам
+                    <span class="btn-arrow">↗</span>
+                </a>
+            </div>
+
+            <div class="features">
+                <article class="feature">
+                    <div class="feature-head">
+                        <span class="feature-num">01</span>
+                        <span class="feature-mark">→</span>
+                    </div>
+                    <h3>Цена ниже бутика</h3>
+                    <p>До −60% от розницы российских магазинов. Мы убираем из стоимости аренду в ТЦ и наценку дистрибьютора.</p>
+                </article>
+
+                <article class="feature feature-dark">
+                    <div class="feature-head">
+                        <span class="feature-num">02</span>
+                        <span class="feature-mark">✕</span>
+                    </div>
+                    <h3>Только оригинал</h3>
+                    <p>Каждая вещь приходит с биркой и упаковкой бренда. Перед отправкой — проверка и фотоотчёт по запросу.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-head">
+                        <span class="feature-num">03</span>
+                        <span class="feature-mark">◆</span>
+                    </div>
+                    <h3>Любой размер</h3>
+                    <p>Никаких «остался только XL». Заказываем именно ту модель, цвет и размер, которые вам нужны.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-head">
+                        <span class="feature-num">04</span>
+                        <span class="feature-mark">▲</span>
+                    </div>
+                    <h3>Прозрачная логистика</h3>
+                    <p>Трек-номер на каждом этапе. Видно, где посылка прямо сейчас. Никаких «где-то в пути».</p>
+                </article>
+
+                <article class="feature feature-dark">
+                    <div class="feature-head">
+                        <span class="feature-num">05</span>
+                        <span class="feature-mark">○</span>
+                    </div>
+                    <h3>Возврат предоплаты</h3>
+                    <p>Если позиции не оказалось в наличии — возвращаем 100% в тот же день. Без квестов и комиссии.</p>
+                </article>
+
+                <article class="feature">
+                    <div class="feature-head">
+                        <span class="feature-num">06</span>
+                        <span class="feature-mark">↗</span>
+                    </div>
+                    <h3>По всей России</h3>
+                    <p>СДЭК, Boxberry, Почта. Курьером по Москве и СПб — день в день. До Камчатки — без вопросов.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== ZIGZAG DIVIDER ============== -->
+    <div class="zigzag zigzag-2" aria-hidden="true"></div>
+
+    <!-- ============== PRICING / SAVINGS ============== -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-tag">
+                    <span class="tag-line"></span>
+                    <span>Экономия</span>
+                </div>
+                <h2 class="section-title">
+                    Сколько вы<br>
+                    <em>не переплачиваете.</em>
+                </h2>
+                <p class="section-sub">Примеры разницы между официальным магазином в РФ и заказом через FoldPlace. Реальная разница зависит от модели, курса и сезона.</p>
+            </div>
+
+            <div class="price-cards">
+                <article class="price-card">
+                    <div class="price-card-tag">Кроссовки</div>
+                    <h3>Базовая пара</h3>
+                    <div class="price-row">
+                        <span>В бутике</span>
+                        <span class="price-old">15 000 ₽</span>
+                    </div>
+                    <div class="price-row">
+                        <span>FoldPlace</span>
+                        <span class="price-new">от 8 900 ₽</span>
+                    </div>
+                    <div class="price-bar">
+                        <div class="price-bar-fill" style="--w: 60%"></div>
+                        <span>−40%</span>
+                    </div>
+                </article>
+
+                <article class="price-card price-card-dark">
+                    <div class="price-card-tag">Верхняя одежда</div>
+                    <h3>Премиум-куртка</h3>
+                    <div class="price-row">
+                        <span>В бутике</span>
+                        <span class="price-old">80 000 ₽</span>
+                    </div>
+                    <div class="price-row">
+                        <span>FoldPlace</span>
+                        <span class="price-new">от 38 000 ₽</span>
+                    </div>
+                    <div class="price-bar">
+                        <div class="price-bar-fill" style="--w: 47%"></div>
+                        <span>−53%</span>
+                    </div>
+                </article>
+
+                <article class="price-card">
+                    <div class="price-card-tag">Худи · Свитшоты</div>
+                    <h3>Топовая модель</h3>
+                    <div class="price-row">
+                        <span>В бутике</span>
+                        <span class="price-old">13 500 ₽</span>
+                    </div>
+                    <div class="price-row">
+                        <span>FoldPlace</span>
+                        <span class="price-new">от 7 800 ₽</span>
+                    </div>
+                    <div class="price-bar">
+                        <div class="price-bar-fill" style="--w: 58%"></div>
+                        <span>−42%</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== FAQ ============== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-head">
+                <div class="section-tag">
+                    <span class="tag-line"></span>
+                    <span>FAQ</span>
+                </div>
+                <h2 class="section-title">
+                    Что обычно<br>
+                    <em>спрашивают.</em>
+                </h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary><span class="faq-q">01 — Это точно оригинал?</span></summary>
+                    <p>Да. Работаем только с проверенными поставщиками и официальными шоурумами. Каждая вещь приходит с биркой и упаковкой. По запросу — фотоотчёт перед отправкой.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span class="faq-q">02 — Сколько идёт заказ?</span></summary>
+                    <p>Стандартный срок — 12–18 дней с момента оплаты. Иногда быстрее: всё зависит от наличия и логистики.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span class="faq-q">03 — Почему такая низкая цена?</span></summary>
+                    <p>Мы не платим за аренду в ТЦ, рекламу на ТВ и наценку дистрибьютора. Работаем напрямую с шоурумом — экономия идёт в цену для вас.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span class="faq-q">04 — Можно ли вернуть, если не подошёл размер?</span></summary>
+                    <p>Каждый заказ индивидуальный, поэтому обмен возможен только при браке или несоответствии заказу. Поэтому мы тщательно подбираем размер заранее — у нас есть таблицы по каждому бренду.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span class="faq-q">05 — Как происходит оплата?</span></summary>
+                    <p>50% предоплаты на карту или СБП — это запускает выкуп. Остаток оплачивается, когда товар прибывает на склад в Москве. Чек предоставляем.</p>
+                </details>
+                <details class="faq-item">
+                    <summary><span class="faq-q">06 — Доставляете в регионы?</span></summary>
+                    <p>Да, по всей России: СДЭК, Boxberry, Почта России. Стоимость рассчитывается отдельно — обычно 300–600 ₽.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== CTA / CONTACT ============== -->
+    <section class="cta" id="contact">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-bg-text" aria-hidden="true">SAY HI</div>
+
+                <div class="cta-grid">
+                    <div class="cta-content">
+                        <div class="cta-tag">
+                            <span class="dot dot-light"></span>
+                            На связи Пн–Вс · 9:00 – 23:00 МСК
+                        </div>
+                        <h2>
+                            Напиши нам<br>
+                            <em>в любой удобный.</em>
+                        </h2>
+                        <p>Менеджер ответит за 15 минут. Подберёт размер, посчитает финальную цену, расскажет про сроки.</p>
+                        <div class="cta-actions">
+                            <a href="https://t.me/foldplace" class="btn btn-light" data-cursor="hover">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                                Написать в Telegram
+                                <span class="btn-arrow">↗</span>
+                            </a>
+                            <a href="mailto:hi@foldplace.ru" class="btn btn-outline-light" data-cursor="hover">hi@foldplace.ru</a>
+                        </div>
+                    </div>
+
+                    <form class="cta-form" id="cta-form">
+                        <div class="cta-form-head">
+                            <span>Быстрый запрос</span>
+                            <span class="cta-form-num">№<span id="reqNum">001</span></span>
+                        </div>
+                        <label class="field">
+                            <span class="field-label">Что хотите заказать</span>
+                            <input type="text" name="item" placeholder="Например: Nike Air Force 1, размер 42">
+                        </label>
+                        <label class="field">
+                            <span class="field-label">Telegram или телефон</span>
+                            <input type="text" name="contact" placeholder="@username или +7 ___ ___ __ __">
+                        </label>
+                        <button type="submit" class="btn btn-light btn-block" data-cursor="hover">
+                            Отправить запрос
+                            <span class="btn-arrow">→</span>
+                        </button>
+                        <div class="cta-form-foot">
+                            <svg viewBox="0 0 100 100" aria-hidden="true">
+                                <path d="M20 30 L40 25 L60 30 L80 25 L80 70 L60 75 L40 70 L20 75 Z M40 25 L40 70 M60 30 L60 75"
+                                      stroke="currentColor" stroke-width="6" fill="none" stroke-linejoin="round"/>
+                            </svg>
+                            Никакого спама. Только ответ по делу.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== FOOTER ============== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-hero">
+                <span class="footer-mark">FoldPlace —</span>
+                <span class="footer-mark footer-mark-em">brand wear,<br>folded the right way.</span>
+            </div>
+
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <a href="#top" class="logo">
+                        <svg class="logo-icon" viewBox="0 0 100 100" aria-hidden="true">
+                            <path d="M20 30 L40 25 L60 30 L80 25 L80 70 L60 75 L40 70 L20 75 Z M40 25 L40 70 M60 30 L60 75"
+                                  stroke="currentColor" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+                        </svg>
+                        <span class="logo-text">FoldPlace</span>
+                    </a>
+                    <p>Брендовая одежда напрямую из шоурумов. Без переплат и витрин.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <a href="#manifesto">Манифест</a>
+                    <a href="#how">Процесс</a>
+                    <a href="#why">Принципы</a>
+                    <a href="#pricing">Экономия</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <a href="https://t.me/foldplace">Telegram ↗</a>
+                    <a href="mailto:hi@foldplace.ru">hi@foldplace.ru</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Часы</h4>
+                    <p>Пн–Вс<br>9:00 — 23:00 МСК</p>
+                    <p class="footer-status">
+                        <span class="dot dot-light"></span> На связи сейчас
+                    </p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© 2026 FoldPlace</span>
+                <span class="footer-id">ID — 0001 / SS26</span>
+                <span>Sharp folds. Soft prices.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
